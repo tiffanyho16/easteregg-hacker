@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HackTerm OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Terminal window -->
+  <div id="terminal-wrapper">
+    <div id="titlebar">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+      <span id="titlebar-label">hackterm — bash — 80×24</span>
+    </div>
+    <div id="output"></div>
+    <div id="input-row">
+      <span id="prompt">user@hackterm:~$&nbsp;</span>
+      <input id="cmd-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false" autofocus />
+    </div>
+  </div>
+
+  <!-- Animation layers -->
+  <canvas id="matrix-canvas"></canvas>
+
+  <canvas id="glitch-overlay"></canvas>
+
+  <div id="access-overlay">
+    <div id="access-stamp">ACCESS GRANTED</div>
+  </div>
+
+  <div id="cat-overlay" class="clickable">
+    <img id="cat-img" src="" alt="cat" />
+    <p>click anywhere to dismiss</p>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+  <canvas id="stars-canvas"></canvas>
+
+  <div id="nametag-overlay">
+    <div id="nametag">
+      <div id="nametag-hello">Hello!</div>
+      <div id="nametag-my-name-is">my name is</div>
+      <div id="nametag-name"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="animations/helpers.js"></script>
+  <script src="animations/matrix.js"></script>
+  <script src="animations/glitch.js"></script>
+  <script src="animations/cat.js"></script>
+  <script src="animations/confetti.js"></script>
+  <script src="animations/stars.js"></script>
+  <script src="animations/access.js"></script>
+  <script src="animations/nametag.js"></script>
+  <script src="animations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
